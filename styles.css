@@ -1,0 +1,25 @@
+/* CSS section */
+body {
+  /* CSS Declaration */
+  /* CSS Rule property:value; */
+  background-color:blue;
+}
+
+.heading {
+  color: green ;
+}
+
+#image {
+  height: 300px;
+  width: 300px;
+}
+
+section {
+  height: 100vh;
+  /* Shorthand metode */
+  border: 5px solid white;
+  /*  Longhand metode */
+  border-width: 5px;
+  border-style: solid;
+  border-color: white;  
+}
